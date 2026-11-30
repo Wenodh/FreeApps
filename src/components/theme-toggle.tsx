@@ -1,12 +1,13 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 type Theme = "light" | "dark" | "system";
 
 export function ThemeToggle() {
   const [theme, setTheme] = useState<Theme>("system");
   const [isDark, setIsDark] = useState(false);
+  const themeRef = useRef<Theme>("system");
 
   useEffect(() => {
     const stored = window.localStorage.getItem("freeapps-theme");
@@ -15,9 +16,10 @@ export function ThemeToggle() {
     const media = window.matchMedia("(prefers-color-scheme: dark)");
 
     setTheme(initialTheme);
+    themeRef.current = initialTheme;
 
     const applyTheme = () => {
-      const dark = initialTheme === "system" ? media.matches : initialTheme === "dark";
+      const dark = themeRef.current === "system" ? media.matches : themeRef.current === "dark";
       setIsDark(dark);
       document.documentElement.dataset.theme = dark ? "dark" : "light";
     };
@@ -30,6 +32,7 @@ export function ThemeToggle() {
 
   function toggleTheme() {
     const nextTheme: Theme = isDark ? "light" : "dark";
+    themeRef.current = nextTheme;
     setTheme(nextTheme);
     setIsDark(nextTheme === "dark");
     document.documentElement.dataset.theme = nextTheme;

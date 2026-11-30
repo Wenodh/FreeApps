@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Contribution guide
+    url: https://github.com/Wenodh/FreeApps/blob/main/CONTRIBUTING.md
+    about: Read how to contribute before opening an issue.
+  - name: Project roadmap
+    url: https://github.com/Wenodh/FreeApps/blob/main/docs/ROADMAP.md
+    about: Check planned work and current project direction.

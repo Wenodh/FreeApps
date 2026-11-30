@@ -1,3 +1,5 @@
+import { ThemeToggle } from "@/components/theme-toggle";
+
 const categories = [
   { number: "01", name: "Productivity", detail: "Plan, write, organize, and get things done." },
   { number: "02", name: "Design & Creativity", detail: "Create graphics, interfaces, images, and media." },
@@ -23,7 +25,7 @@ export default function Home() {
       <header className="site-header">
         <a className="brand" href="/" aria-label="FreeApps home"><span className="brand-mark" aria-hidden="true">f.</span><span>freeapps<span className="brand-period">.</span></span></a>
         <nav className="desktop-nav" aria-label="Main navigation"><a href="#categories">Explore</a><a href="#principles">Our approach</a><a href="#community">Community</a></nav>
-        <a className="header-cta" href="https://github.com/Wenodh/FreeApps" target="_blank" rel="noreferrer">View on GitHub <ArrowIcon /></a>
+        <div className="header-actions"><ThemeToggle /><a className="header-cta" href="https://github.com/Wenodh/FreeApps" target="_blank" rel="noreferrer">View on GitHub <ArrowIcon /></a></div>
       </header>
 
       <section className="hero page-wrap">

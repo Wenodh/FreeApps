@@ -29,7 +29,7 @@ Build FreeApps as a trustworthy community project for discovering, understanding
 1. Inspect existing code before editing.
 2. Make the smallest coherent change.
 3. Add/update tests for behavior changes.
-4. Run lint, typecheck, tests, and production build when possible.
+4. Run `npm run validate` (lint, typecheck, and production build), plus tests when present.
 5. Review diffs for policy violations, secrets, scope creep, and accessibility regressions.
 6. Update relevant documentation.
 7. Report checks actually run; never claim unexecuted checks passed.

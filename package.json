@@ -4,15 +4,12 @@
   "private": true,
   "description": "Discover, compare, access, and download useful free software.",
   "license": "MIT",
-  "engines": {
-    "node": "24.x"
-  },
+  "engines": { "node": ">=20.9.0" },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "lint": "eslint .",
-    "typecheck": "tsc --noEmit",
-    "validate": "npm run lint && npm run typecheck && npm run build"
+    "typecheck": "tsc --noEmit"
   },
   "dependencies": {
     "next": "16.4.6",
@@ -27,6 +24,6 @@
     "eslint": "^9.39.2",
     "eslint-config-next": "16.4.6",
     "tailwindcss": "4.3.5",
-    "typescript": "6.0.3"
+    "typescript": "7.0.2"
   }
 }

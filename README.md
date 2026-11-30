@@ -76,7 +76,6 @@ npm run dev       # Start the development server
 npm run build     # Create the production static export in out/
 npm run lint      # Run ESLint
 npm run typecheck # Run TypeScript checks
-npm run validate  # Run lint, typecheck, and production build
 ```
 
 The production build uses Next.js static export and writes the deployable site to `out/`. A persistent Next.js server is not required or supported by the initial deployment architecture.

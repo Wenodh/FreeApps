@@ -36,7 +36,7 @@ export default function Home() {
           <div className="hero-actions"><a className="button button-primary" href="#categories">Explore the vision <ArrowIcon /></a><a className="button button-secondary" href="https://github.com/Wenodh/FreeApps" target="_blank" rel="noreferrer">Contribute on GitHub</a></div>
           <div className="hero-note"><span className="note-icon" aria-hidden="true">✳</span>No account required. No paid services. Built in the open.</div>
         </div>
-        <div className="hero-art" aria-hidden="true">
+        <div className="hero-art" aria-label="Illustration representing a collection of software tools">
           <div className="art-orbit orbit-one" /><div className="art-orbit orbit-two" />
           <div className="art-center"><span>f.</span><small>FIND YOUR<br />NEXT TOOL</small></div>
           <div className="art-tile tile-one"><span>✳</span><small>CREATE</small></div><div className="art-tile tile-two"><span>⌘</span><small>BUILD</small></div><div className="art-tile tile-three"><span>◫</span><small>ORGANIZE</small></div><div className="art-tile tile-four"><span>↗</span><small>DISCOVER</small></div>

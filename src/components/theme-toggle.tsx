@@ -10,12 +10,7 @@ export function ThemeToggle() {
   const themeRef = useRef<Theme>("system");
 
   useEffect(() => {
-    let stored: string | null = null;
-    try {
-      stored = window.localStorage.getItem("freeapps-theme");
-    } catch {
-      // Theme selection still works for this session when storage is unavailable.
-    }
+    const stored = window.localStorage.getItem("freeapps-theme");
     const initialTheme: Theme =
       stored === "light" || stored === "dark" ? stored : "system";
     const media = window.matchMedia("(prefers-color-scheme: dark)");
@@ -41,11 +36,7 @@ export function ThemeToggle() {
     setTheme(nextTheme);
     setIsDark(nextTheme === "dark");
     document.documentElement.dataset.theme = nextTheme;
-    try {
-      window.localStorage.setItem("freeapps-theme", nextTheme);
-    } catch {
-      // Keep the selected theme active for this session when storage is unavailable.
-    }
+    window.localStorage.setItem("freeapps-theme", nextTheme);
   }
 
   return (
